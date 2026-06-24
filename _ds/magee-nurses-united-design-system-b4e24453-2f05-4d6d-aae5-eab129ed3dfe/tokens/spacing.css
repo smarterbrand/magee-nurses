@@ -1,0 +1,30 @@
+/* ============================================================
+   SPACING & LAYOUT — 4px base grid.
+   The brand favors TIGHT, consistent margins (logo clearspace
+   as the unit). Generous outer margins only on long-form print.
+   ============================================================ */
+
+:root {
+  --space-0:   0;
+  --space-1:   0.25rem;  /* 4px  */
+  --space-2:   0.5rem;   /* 8px  */
+  --space-3:   0.75rem;  /* 12px */
+  --space-4:   1rem;     /* 16px */
+  --space-5:   1.5rem;   /* 24px */
+  --space-6:   2rem;     /* 32px */
+  --space-7:   3rem;     /* 48px */
+  --space-8:   4rem;     /* 64px */
+  --space-9:   6rem;     /* 96px */
+  --space-10:  8rem;     /* 128px */
+
+  /* Layout */
+  --container-max: 1280px;
+  --container-text: 720px;   /* long-form measure */
+  --gutter:        2rem;
+  --section-y:     6rem;
+
+  /* Signature horizontal rule weights (brand: ~0.6% / ~0.9% of width) */
+  --rule:       2px;   /* standard grouping line  */
+  --rule-bold:  6px;   /* heavy framing line      */
+  --stroke-outline: 3px; /* outlined-text / swoosh stroke */
+}

@@ -1,0 +1,66 @@
+/* ============================================================
+   COLORS — SEIU "Boundless Power" palette + UI derivations
+   Core four are exact brand values. Tints/shades are
+   oklch-harmonious derivations for interface needs (hover,
+   borders, surfaces) — not part of the canonical four.
+   ============================================================ */
+
+:root {
+  /* --- Core brand (canonical) --- */
+  --seiu-purple: #6E3DB8;   /* Union Purple  · usage ~35% */
+  --seiu-gold:   #FFCE08;   /* Power Gold    · usage ~20% */
+  --seiu-black:  #010203;   /* Strong Black  · usage ~35% */
+  --seiu-stone:  #F2EEE9;   /* Warm Stone    · usage ~10% */
+
+  /* --- Purple ramp (derived) --- */
+  --purple-900: #2E1652;
+  --purple-800: #4A2682;
+  --purple-700: #5C30A0;   /* hover on purple */
+  --purple-600: #6E3DB8;   /* = brand purple */
+  --purple-400: #9A73D6;
+  --purple-200: #CDB6EC;
+  --purple-100: #E7DBF7;
+  --purple-050: #F2ECFB;
+
+  /* --- Gold ramp (derived) --- */
+  --gold-700: #C99E00;
+  --gold-600: #E6B800;     /* hover on gold */
+  --gold-500: #FFCE08;     /* = brand gold */
+  --gold-200: #FFE894;
+  --gold-100: #FFF4C9;
+
+  /* --- Neutral / stone ramp (derived) --- */
+  --black-900: #010203;    /* = brand black */
+  --ink-800:   #17171A;    /* off-black surfaces */
+  --ink-700:   #2A2A2E;
+  --ink-500:   #5A5A60;    /* muted text on light */
+  --ink-300:   #9A968F;
+  --stone-300: #D8D1C5;    /* hairlines on stone */
+  --stone-200: #E4DDD3;
+  --stone-100: #F2EEE9;    /* = brand stone */
+  --stone-050: #F8F6F2;
+  --white:     #FFFFFF;
+
+  /* --- Semantic aliases (use these in product) --- */
+  --surface-base:    var(--stone-100);  /* default page bg  */
+  --surface-raised:  var(--white);
+  --surface-ink:     var(--seiu-black); /* dark sections    */
+  --surface-purple:  var(--seiu-purple);
+  --surface-sunken:  var(--stone-050);
+
+  --text-primary:    var(--seiu-black);
+  --text-muted:      var(--ink-500);
+  --text-on-dark:    var(--seiu-stone);
+  --text-on-purple:  var(--seiu-stone);
+  --text-accent:     var(--seiu-purple);
+  --text-highlight:  var(--seiu-gold);  /* highlight words on dark only */
+
+  --border-strong:   var(--seiu-black);
+  --border-hairline: var(--stone-300);
+  --border-on-dark:  rgba(242,238,233,0.22);
+
+  --link:            var(--seiu-purple);
+  --link-on-dark:    var(--seiu-gold);
+
+  --focus-ring:      var(--seiu-gold);
+}

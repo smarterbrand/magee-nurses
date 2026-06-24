@@ -1,0 +1,37 @@
+/* ============================================================
+   EFFECTS — radii, borders, shadows, motion.
+   The brand is FLAT and bold: color-blocking over soft shadows,
+   near-square corners, strong solid borders. Shadows are used
+   sparingly for raised UI only (web product), never on the
+   identity graphics.
+   ============================================================ */
+
+:root {
+  /* Radii — kept tight; the system reads as crisp, not pill-soft */
+  --radius-none: 0;
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   8px;    /* max for product cards */
+  --radius-pill: 999px;  /* buttons / tags only   */
+
+  /* Borders */
+  --border-1: 1px solid var(--border-hairline);
+  --border-2: 2px solid var(--border-strong);
+  --border-ink: 2px solid var(--seiu-black);
+
+  /* Shadows — restrained, neutral (no colored glows) */
+  --shadow-sm: 0 1px 2px rgba(1,2,3,0.08);
+  --shadow-md: 0 4px 16px rgba(1,2,3,0.10);
+  --shadow-lg: 0 12px 36px rgba(1,2,3,0.14);
+
+  /* Motion — purposeful, forward; no bounce/elastic */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);    /* @kind other */
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);   /* @kind other */
+  --dur-fast:   120ms;   /* @kind other */
+  --dur-base:   200ms;   /* @kind other */
+  --dur-slow:   360ms;   /* @kind other */
+
+  /* Interaction conventions */
+  --press-scale: 0.97;        /* @kind other */ /* press shrinks slightly */
+  --hover-dim:   0.88;        /* @kind other */ /* gold/stone hover = darken via overlay */
+}

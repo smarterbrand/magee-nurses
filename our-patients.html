@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Patients | Magee Nurses United</title>
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/colors.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/typography.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/effects.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #fff; -webkit-font-smoothing: antialiased; font-family: 'DM Sans', system-ui, sans-serif; color: #010203; }
+  a { color: inherit; }
+  img { display: block; }
+
+  .mnu-navlink { position: relative; text-decoration: none; padding-bottom: 3px; }
+  .mnu-navlink::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: #010203; transition: width .25s cubic-bezier(.2,.6,.2,1); }
+  .mnu-navlink:hover::after, .mnu-navlink.active::after { width: 100%; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6em;
+    font-family: 'Fira Mono', monospace; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; border: 1.5px solid; border-radius: 999px;
+    cursor: pointer; text-decoration: none;
+    transition: background 120ms ease, color 120ms ease;
+  }
+  .btn-sm  { padding: 0.5rem 1rem;    font-size: 0.75rem; }
+  .btn-lg  { padding: 0.9rem 1.7rem;  font-size: 0.875rem; }
+  .btn-ink  { background: #010203; color: #fff; border-color: #010203; }
+  .btn-ink:hover { background: #2a2a2e; }
+  .btn-outline { background: transparent; color: #010203; border-color: #010203; }
+  .btn-outline:hover { background: rgba(1,2,3,.05); }
+
+  .display-headline {
+    font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 800;
+    letter-spacing: -0.01em; text-transform: uppercase; line-height: 0.95;
+  }
+  .eyebrow {
+    font-family: 'Fira Mono', monospace; font-size: 11px; font-weight: 500;
+    letter-spacing: 0.16em; text-transform: uppercase; color: #888;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .eyebrow::before { content: ""; display: inline-block; width: 16px; height: 1px; background: #888; flex: none; }
+
+  .mono-label { font-family: 'Fira Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #888; }
+  .img-ph { background: #e9e9e9; display: flex; align-items: center; justify-content: center; font-family: 'Fira Mono', monospace; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #999; }
+  .todo { font-family: 'Fira Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #999; background: #f4f4f4; border: 1px dashed #ccc; padding: 8px 12px; display: inline-block; margin-top: 8px; }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+</style>
+</head>
+<body>
+
+<!-- ALERT BAR -->
+<a href="index.html#happening" style="display:flex;align-items:center;justify-content:center;gap:12px;background:#010203;color:#fff;padding:10px 24px;text-decoration:none;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.12em;text-transform:uppercase;font-weight:500">
+  <span style="width:6px;height:6px;background:#FFCE08;display:inline-block;flex:none"></span>
+  <span>July 8 &mdash; All-member meeting &amp; vote &nbsp;&middot;&nbsp; Show up in person. Bring a coworker.</span>
+  <span style="font-family:'DM Sans',sans-serif;font-weight:700">&rarr;</span>
+</a>
+
+<!-- HEADER -->
+<header style="position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e0e0e0">
+  <div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="index.html" style="display:flex;align-items:center;text-decoration:none;flex:none" aria-label="Magee Nurses United — Home">
+      <img src="assets/logos/magee-nurses-united-black.svg" alt="Magee Nurses &amp; Advanced Practitioners United" style="height:51px">
+    </a>
+    <nav style="display:flex;align-items:center;gap:28px;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.12em;text-transform:uppercase;color:#010203;font-weight:500">
+      <a class="mnu-navlink" href="who-we-are.html">Who we are</a>
+      <a class="mnu-navlink" href="our-priorities.html">Our priorities</a>
+      <a class="mnu-navlink active" href="our-patients.html">Our patients</a>
+    </nav>
+    <a href="join.html" class="btn btn-ink btn-sm">Join the union &rarr;</a>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section style="padding:80px 0 64px;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end">
+      <div>
+        <div class="eyebrow" style="margin-bottom:20px">Our patients</div>
+        <h1 class="display-headline" style="font-size:72px;margin:0">Caring for our community.</h1>
+      </div>
+      <div>
+        <p style="font-size:19px;line-height:1.6;color:#2a2a2e;margin:0 0 16px">When we started negotiations in January 2026, we launched a survey for patients and community members to get feedback on how, together, we can elevate women&rsquo;s and family health at Magee.</p>
+        <p style="font-size:19px;line-height:1.6;color:#2a2a2e;margin:0">This feedback &mdash; over 1,000 responses and counting &mdash; has helped us advocate for the things that matter most to you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HERO IMAGE -->
+<section>
+  <div class="img-ph" style="width:100%;height:480px">(image)</div>
+</section>
+
+<!-- WHAT THE COMMUNITY TOLD US -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">What the community told us</div>
+    <h2 class="display-headline" style="font-size:52px;margin:0 0 40px">Two overwhelming asks.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#e0e0e0;border:1px solid #e0e0e0">
+      <div style="background:#fff;padding:48px;display:flex;align-items:center;justify-content:center">
+        <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:42px;font-weight:800;line-height:1.05;text-transform:uppercase;margin:0;text-align:center">&ldquo;More time with nurses&rdquo;</p>
+      </div>
+      <div style="background:#f7f7f7;padding:48px;display:flex;align-items:center;justify-content:center">
+        <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:42px;font-weight:800;line-height:1.05;text-transform:uppercase;margin:0;text-align:center">&ldquo;Better postpartum care, including paid parental leave&rdquo;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE RESPONDED -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0;background:#f7f7f7">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+      <div>
+        <div class="eyebrow" style="margin-bottom:20px">How we responded</div>
+        <h2 class="display-headline" style="font-size:52px;margin:0 0 28px">What we&rsquo;re doing about it.</h2>
+      </div>
+      <div>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0 0 20px">So we&rsquo;ve proposed that UPMC implement evidence-based nurse-to-patient ratio standards that will allow for more time with our patients at the bedside and more postpartum support for parents.</p>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0 0 20px">In fact, we&rsquo;re not waiting for UPMC to agree on postpartum support &mdash; Magee nurses are leading the charge for 18 weeks&rsquo; Paid Parental Leave in Allegheny County. We see firsthand how more time at home with a new family leads to better outcomes for parents, babies, and the community, so we worked with a coalition of community organizations to get the policy considered by the County Board of Health.</p>
+        <div class="todo">TODO @ launch &mdash; add current status of the parental-leave policy proposal</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW YOU CAN SUPPORT -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">How you can support</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+      <div>
+        <h2 class="display-headline" style="font-size:52px;margin:0 0 24px">Stand with Magee nurses.</h2>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0 0 28px">Your voice matters. Patients and community members can support the campaign for better care at Magee.</p>
+        <div class="todo">TODO @ launch &mdash; define the desired action (e.g. sign petition · leave a message of support · share)</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+          <a href="#" class="btn btn-ink btn-lg">[Primary action] &rarr;</a>
+          <a href="#" class="btn btn-outline btn-lg">[Secondary action]</a>
+        </div>
+      </div>
+      <div class="img-ph" style="width:100%;aspect-ratio:4/3">(image)</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT PATIENTS ARE SAYING -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0;background:#f7f7f7">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">What patients are saying</div>
+    <h2 class="display-headline" style="font-size:52px;margin:0 0 12px">Voices from our community.</h2>
+    <div class="todo" style="margin-bottom:40px">TODO @ launch &mdash; testimonial quotes &amp; photos to be supplied</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e0e0e0;border:1px solid #e0e0e0">
+      <div style="background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px">
+        <div class="img-ph" style="width:72px;height:72px;border-radius:50%;flex:none">(image)</div>
+        <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:22px;font-weight:700;line-height:1.2;margin:0;color:#2a2a2e">&ldquo;Quote placeholder &mdash; patient / community testimonial.&rdquo;</p>
+        <div class="mono-label" style="margin-top:auto">Name &middot; Role</div>
+      </div>
+      <div style="background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px">
+        <div class="img-ph" style="width:72px;height:72px;border-radius:50%;flex:none">(image)</div>
+        <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:22px;font-weight:700;line-height:1.2;margin:0;color:#2a2a2e">&ldquo;Quote placeholder &mdash; patient / community testimonial.&rdquo;</p>
+        <div class="mono-label" style="margin-top:auto">Name &middot; Role</div>
+      </div>
+      <div style="background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px">
+        <div class="img-ph" style="width:72px;height:72px;border-radius:50%;flex:none">(image)</div>
+        <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:22px;font-weight:700;line-height:1.2;margin:0;color:#2a2a2e">&ldquo;Quote placeholder &mdash; patient / community testimonial.&rdquo;</p>
+        <div class="mono-label" style="margin-top:auto">Name &middot; Role</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section style="padding:72px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center">
+    <div>
+      <div class="eyebrow" style="margin-bottom:16px">Join the fight</div>
+      <h2 class="display-headline" style="font-size:48px;margin:0">Our priorities &mdash; and your membership.</h2>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;flex:none">
+      <a href="our-priorities.html" class="btn btn-outline btn-lg">Our priorities</a>
+      <a href="join.html" class="btn btn-ink btn-lg">Join the union &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#fff;padding:56px 0 40px">
+  <div class="wrap">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid #e0e0e0">
+      <div style="max-width:360px">
+        <img src="assets/logos/magee-nurses-united-black.svg" alt="Magee Nurses &amp; Advanced Practitioners United" style="height:40px;margin-bottom:16px">
+        <p style="font-size:14px;line-height:1.6;color:#888;margin:0">A local of nurses and advanced practitioners at UPMC Magee-Womens Hospital, organizing with SEIU Healthcare Pennsylvania.</p>
+      </div>
+      <div style="display:flex;gap:56px;flex-wrap:wrap;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="color:#aaa">The campaign</span>
+          <a class="mnu-navlink" href="who-we-are.html" style="text-decoration:none;color:#010203">Who we are</a>
+          <a class="mnu-navlink" href="our-priorities.html" style="text-decoration:none;color:#010203">Our priorities</a>
+          <a class="mnu-navlink" href="our-patients.html" style="text-decoration:none;color:#010203;font-weight:600">Our patients</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="color:#aaa">Take action</span>
+          <a class="mnu-navlink" href="join.html" style="text-decoration:none;color:#010203">Join the union</a>
+          <a class="mnu-navlink" href="mailto:morgin.goldberg@seiuhcpa.org" style="text-decoration:none;color:#010203">Contact the committee</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:28px">
+      <div class="display-headline" style="font-size:28px">Unite. Fight. Win.</div>
+      <div style="font-family:'Fira Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#aaa">&copy; 2026 Magee Nurses United &middot; SEIU Healthcare PA</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

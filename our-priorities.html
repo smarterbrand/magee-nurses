@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Priorities | Magee Nurses United</title>
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/colors.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/typography.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/magee-nurses-united-design-system-b4e24453-2f05-4d6d-aae5-eab129ed3dfe/tokens/effects.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #fff; -webkit-font-smoothing: antialiased; font-family: 'DM Sans', system-ui, sans-serif; color: #010203; }
+  a { color: inherit; }
+  img { display: block; }
+
+  .mnu-navlink { position: relative; text-decoration: none; padding-bottom: 3px; }
+  .mnu-navlink::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: #010203; transition: width .25s cubic-bezier(.2,.6,.2,1); }
+  .mnu-navlink:hover::after, .mnu-navlink.active::after { width: 100%; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6em;
+    font-family: 'Fira Mono', monospace; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; border: 1.5px solid; border-radius: 999px;
+    cursor: pointer; text-decoration: none;
+    transition: background 120ms ease, color 120ms ease;
+  }
+  .btn-sm  { padding: 0.5rem 1rem;    font-size: 0.75rem; }
+  .btn-lg  { padding: 0.9rem 1.7rem;  font-size: 0.875rem; }
+  .btn-ink  { background: #010203; color: #fff; border-color: #010203; }
+  .btn-ink:hover { background: #2a2a2e; }
+  .btn-outline { background: transparent; color: #010203; border-color: #010203; }
+  .btn-outline:hover { background: rgba(1,2,3,.05); }
+
+  .display-headline {
+    font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 800;
+    letter-spacing: -0.01em; text-transform: uppercase; line-height: 0.95;
+  }
+  .eyebrow {
+    font-family: 'Fira Mono', monospace; font-size: 11px; font-weight: 500;
+    letter-spacing: 0.16em; text-transform: uppercase; color: #888;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .eyebrow::before { content: ""; display: inline-block; width: 16px; height: 1px; background: #888; flex: none; }
+
+  .mono-label { font-family: 'Fira Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #888; }
+  .img-ph { background: #e9e9e9; display: flex; align-items: center; justify-content: center; font-family: 'Fira Mono', monospace; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #999; }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+</style>
+</head>
+<body>
+
+<!-- ALERT BAR -->
+<a href="index.html#happening" style="display:flex;align-items:center;justify-content:center;gap:12px;background:#010203;color:#fff;padding:10px 24px;text-decoration:none;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.12em;text-transform:uppercase;font-weight:500">
+  <span style="width:6px;height:6px;background:#FFCE08;display:inline-block;flex:none"></span>
+  <span>July 8 &mdash; All-member meeting &amp; vote &nbsp;&middot;&nbsp; Show up in person. Bring a coworker.</span>
+  <span style="font-family:'DM Sans',sans-serif;font-weight:700">&rarr;</span>
+</a>
+
+<!-- HEADER -->
+<header style="position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e0e0e0">
+  <div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="index.html" style="display:flex;align-items:center;text-decoration:none;flex:none" aria-label="Magee Nurses United — Home">
+      <img src="assets/logos/magee-nurses-united-black.svg" alt="Magee Nurses &amp; Advanced Practitioners United" style="height:51px">
+    </a>
+    <nav style="display:flex;align-items:center;gap:28px;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.12em;text-transform:uppercase;color:#010203;font-weight:500">
+      <a class="mnu-navlink" href="who-we-are.html">Who we are</a>
+      <a class="mnu-navlink active" href="our-priorities.html">Our priorities</a>
+      <a class="mnu-navlink" href="our-patients.html">Our patients</a>
+    </nav>
+    <a href="join.html" class="btn btn-ink btn-sm">Join the union &rarr;</a>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section style="padding:80px 0 64px;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end">
+      <div>
+        <div class="eyebrow" style="margin-bottom:20px">Our priorities</div>
+        <h1 class="display-headline" style="font-size:72px;margin:0">Put the humanity back in healthcare.</h1>
+      </div>
+      <div>
+        <p style="font-size:19px;line-height:1.6;color:#2a2a2e;margin:0">Our goal is to put the humanity back in healthcare by having more time with our patients and making our profession sustainable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WE'RE ADVOCATING FOR -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">We&rsquo;re advocating for</div>
+    <h2 class="display-headline" style="font-size:52px;margin:0 0 40px">Three things that will change everything.</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e0e0e0;border:1px solid #e0e0e0">
+      <div style="background:#fff;padding:32px">
+        <div class="img-ph" style="width:100%;aspect-ratio:1/1;margin-bottom:24px">(image)</div>
+        <h3 class="display-headline" style="font-size:28px;margin:0 0 12px">Paid Parental Leave for All</h3>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0">We&rsquo;re leading the call for 18 weeks&rsquo; paid leave for all parents in Allegheny County.</p>
+      </div>
+      <div style="background:#fff;padding:32px">
+        <div class="img-ph" style="width:100%;aspect-ratio:1/1;margin-bottom:24px">(image)</div>
+        <h3 class="display-headline" style="font-size:28px;margin:0 0 12px">Safe Staffing</h3>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0">National, evidence-based staffing ratios will give us more time with every patient.</p>
+      </div>
+      <div style="background:#fff;padding:32px">
+        <div class="img-ph" style="width:100%;aspect-ratio:1/1;margin-bottom:24px">(image)</div>
+        <h3 class="display-headline" style="font-size:28px;margin:0 0 12px">Nurse Retention</h3>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0">Our compensation and benefits should be transparent, equitable, reward experience, and lead the market.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEMS -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0;background:#f7f7f7">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">The problems</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+      <div>
+        <h2 class="display-headline" style="font-size:52px;margin:0 0 28px">A system that puts profits over patients.</h2>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0 0 18px">Across the U.S., people are getting sicker and poorer under a healthcare system that puts profits over patient care. Despite spending more on healthcare than any other nation, we have some of the poorest health outcomes on earth. <span style="color:#888">(Source: Commonwealth Fund)</span></p>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0">Here at Magee, too often nurses are rushed through care, unable to give patients the time they deserve because we&rsquo;re juggling overwhelming assignments. At the same time, nurses &mdash; and thousands of other working families in this region &mdash; still lack professional benefits, time, and support like paid parental leave and affordable health insurance.</p>
+      </div>
+      <div>
+        <!-- Pull stat -->
+        <div style="border-top:2px solid #010203;padding-top:28px;margin-bottom:40px">
+          <p style="font-family:'Barlow Semi Condensed',sans-serif;font-size:34px;font-weight:800;line-height:1.1;color:#010203;margin:0 0 10px">Pennsylvania has the worst nursing shortage crisis in the entire nation &mdash; 20,000 unfilled positions.</p>
+        </div>
+        <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0">Our work gets harder every year as patients&rsquo; needs grow more complex and the profession struggles through a crisis accelerated by COVID. A lack of benefits and compensation drives experienced nurses from the field and creates a constant churn of new nurses.</p>
+      </div>
+    </div>
+
+    <!-- 2025 Survey -->
+    <div style="margin-top:56px">
+      <div class="mono-label" style="margin-bottom:20px">What we learned from our 2025 survey of Magee nurses</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#e0e0e0;border:1px solid #e0e0e0">
+        <div style="background:#fff;padding:32px">
+          <h3 class="display-headline" style="font-size:22px;margin:0 0 18px">What&rsquo;s most important to us</h3>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Pay and compensation</li>
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Staffing, workload, and time with patients</li>
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Scheduling</li>
+          </ul>
+        </div>
+        <div style="background:#fff;padding:32px">
+          <h3 class="display-headline" style="font-size:22px;margin:0 0 18px">What we&rsquo;re least satisfied with</h3>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Parental leave</li>
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Health insurance</li>
+            <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Experienced-nurse retention</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE SOLUTIONS -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">The solutions</div>
+    <h2 class="display-headline" style="font-size:52px;margin:0 0 40px">What we&rsquo;re fighting for.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#e0e0e0;border:1px solid #e0e0e0">
+      <div style="background:#fff;padding:36px">
+        <h3 class="display-headline" style="font-size:28px;margin:0 0 16px">Paid Parental Leave for All</h3>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0 0 16px">Leading a coalition for a policy giving every parent working in Allegheny County paid parental leave &mdash; one of the best ways to improve outcomes for mothers and babies, and a direct response to community feedback on postpartum support.</p>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0 0 24px;border-top:1px solid #e0e0e0;padding-top:16px">In May, the County Board of Health introduced the proposal for 18 weeks&rsquo; paid parental leave.</p>
+        <a href="#" class="btn btn-outline" style="font-size:0.8rem;padding:0.7rem 1.3rem">Sign the petition</a>
+      </div>
+      <div style="background:#fff;padding:36px">
+        <h3 class="display-headline" style="font-size:28px;margin:0 0 16px">Protections for Nurses and Patients</h3>
+        <p style="font-size:16px;line-height:1.65;color:#2a2a2e;margin:0 0 16px">We are united for a contract that includes:</p>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+          <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Minimum, acuity-based staffing levels per department, proven necessary to protect patient safety and quality of care.</li>
+          <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Scheduling that drives sustainability, letting nurses stay at the bedside as life circumstances evolve.</li>
+          <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Significant pay investment for all RNs, NPs, midwives, and lactation consultants reflecting our role in UPMC&rsquo;s success.</li>
+          <li style="font-size:16px;line-height:1.6;color:#2a2a2e;border-top:1px solid #e0e0e0;padding:12px 0">Professional benefits: affordable health insurance, adequate time off, and training/education that preserves Magee&rsquo;s leadership in women&rsquo;s health.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UPMC CAN LEAD THE WAY -->
+<section style="padding:88px 0;border-bottom:1px solid #e0e0e0;background:#f7f7f7">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:20px">UPMC can lead the way</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-bottom:56px">
+      <h2 class="display-headline" style="font-size:52px;margin:0">The resources to do it right.</h2>
+      <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0;align-self:end">While these challenges aren&rsquo;t unique to UPMC, we believe UPMC and Magee are uniquely positioned &mdash; with the resources and expertise &mdash; to chart a new path forward for our healthcare system.</p>
+    </div>
+
+    <!-- Magee stats -->
+    <div class="mono-label" style="margin-bottom:16px">Magee by the numbers</div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e0e0e0;border:1px solid #e0e0e0;margin-bottom:32px">
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">#1 / 152</div>
+        <div class="mono-label">Most profitable general acute-care hospitals in PA</div>
+      </div>
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">$437.5M</div>
+        <div class="mono-label">In operating profit</div>
+      </div>
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">23%</div>
+        <div class="mono-label">Operating margin &mdash; more than triple the state average</div>
+      </div>
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">$1.64B</div>
+        <div class="mono-label">In patient revenue</div>
+      </div>
+    </div>
+
+    <!-- UPMC stats -->
+    <div class="mono-label" style="margin-bottom:16px">UPMC by the numbers</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e0e0e0;border:1px solid #e0e0e0;margin-bottom:40px">
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">$9.2B</div>
+        <div class="mono-label">In cash &amp; investments</div>
+      </div>
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">+$625M</div>
+        <div class="mono-label">Increase in operating income (2025 over 2024)</div>
+      </div>
+      <div style="background:#fff;padding:28px">
+        <div class="display-headline" style="font-size:36px;margin:0 0 8px">5th largest</div>
+        <div class="mono-label">Integrated health system in the U.S. by revenue</div>
+      </div>
+    </div>
+
+    <p style="font-size:17px;line-height:1.7;color:#2a2a2e;margin:0;max-width:80ch">We take deep pride in the success of our hospital, and call on UPMC to use our immense profits &mdash; which we helped generate &mdash; to invest in evidence-based staffing standards, fair compensation and benefits, and safe working conditions.</p>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section style="padding:72px 0;border-bottom:1px solid #e0e0e0">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center">
+    <div>
+      <div class="eyebrow" style="margin-bottom:16px">Add your voice</div>
+      <h2 class="display-headline" style="font-size:48px;margin:0">Our patients &mdash; and your membership.</h2>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;flex:none">
+      <a href="our-patients.html" class="btn btn-outline btn-lg">Our patients</a>
+      <a href="join.html" class="btn btn-ink btn-lg">Join the union &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#fff;padding:56px 0 40px">
+  <div class="wrap">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid #e0e0e0">
+      <div style="max-width:360px">
+        <img src="assets/logos/magee-nurses-united-black.svg" alt="Magee Nurses &amp; Advanced Practitioners United" style="height:40px;margin-bottom:16px">
+        <p style="font-size:14px;line-height:1.6;color:#888;margin:0">A local of nurses and advanced practitioners at UPMC Magee-Womens Hospital, organizing with SEIU Healthcare Pennsylvania.</p>
+      </div>
+      <div style="display:flex;gap:56px;flex-wrap:wrap;font-family:'Fira Mono',monospace;font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="color:#aaa">The campaign</span>
+          <a class="mnu-navlink" href="who-we-are.html" style="text-decoration:none;color:#010203">Who we are</a>
+          <a class="mnu-navlink" href="our-priorities.html" style="text-decoration:none;color:#010203;font-weight:600">Our priorities</a>
+          <a class="mnu-navlink" href="our-patients.html" style="text-decoration:none;color:#010203">Our patients</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="color:#aaa">Take action</span>
+          <a class="mnu-navlink" href="join.html" style="text-decoration:none;color:#010203">Join the union</a>
+          <a class="mnu-navlink" href="mailto:morgin.goldberg@seiuhcpa.org" style="text-decoration:none;color:#010203">Contact the committee</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:28px">
+      <div class="display-headline" style="font-size:28px">Unite. Fight. Win.</div>
+      <div style="font-family:'Fira Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#aaa">&copy; 2026 Magee Nurses United &middot; SEIU Healthcare PA</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
